@@ -189,6 +189,8 @@ You still cannot crystallize bosses or semi-bosses with this block.
 
 Concentrated end medium can be obtained through farming or by picking it up from a block that can sometimes generate beneath special chorus plants, this is done using buckets.
 
+***
+
 <ins>**Known issues and what to expect in future versions**<ins>
 * No issues so far with this block.
 </details>
@@ -232,6 +234,8 @@ This block will also automatically store any fluid adjacent to it if said fluid 
 
 Some chorus plants have roots that pierce the outer End Island they inhabit down to their very bottom, around these roots you will find end drenchstone blocks, usually filled with concentrated end medium.
 
+***
+
 <ins>**Known issues and what to expect in future versions**<ins>
 * It is possible to dupe fluids under certain conditions, this bug is set in high priority for fixing next release.
 * I've tried making it store modded fluids but it didn't work out very well, in the very far future I might revisit the idea.
@@ -271,6 +275,8 @@ Rooted end stone blocks will get overstimulated when they are adjacent to end dr
 ![GET IT](https://user-images.githubusercontent.com/75187144/215324083-03ff1e06-fa76-4e2b-82f7-0e84607536c0.png)
 
 Some chorus plants have roots that pierce their host End Island down to their very bottom; those roots are inside these blocks.
+
+***
 
 <ins>**Known issues and what to expect in future versions**<ins>
 * The texture for fresh/overstimulated rooted end stone is not its definitive version.
@@ -316,6 +322,8 @@ When an entity touches them, a random malicious status effect will be applied to
 ![GET IT](https://user-images.githubusercontent.com/75187144/215324083-03ff1e06-fa76-4e2b-82f7-0e84607536c0.png)
 
 They grow below the outer End Islands, when broken they might drop their block item.
+
+***
 
 <ins>**Known issues and what to expect in future versions**<ins>
 * No issues nor planned features for this block so far.
@@ -366,6 +374,8 @@ In order to obtain the block itself, you need a silk touch diamond or above pick
 If you use a diamond or above pickaxe without silk touch to mine it, you will obtain endbrite shards, required for crafting endbrite gear.
 
 Using fortune can give you more endbrite shards.
+
+***
 
 <ins>**Known issues and what to expect in future versions**<ins>
 * Dripping particles sometimes get stuck inside the block itself, this is because the particles the block uses are the same particles that the crying obsidian block uses; in future versions, endbrite tubes will use their own custom particles.
