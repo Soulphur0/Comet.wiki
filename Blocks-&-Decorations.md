@@ -153,7 +153,7 @@ You can get this block by setting End Medium on fire.
 <details>
   <summary>Concentrated End medium</summary>
   
-### Concentrated End Medium
+# Concentrated End Medium
 
 ![imagen](https://user-images.githubusercontent.com/75187144/214431911-0a7a247e-deea-4b6e-b595-511e86bd31cc.png)
 
