@@ -1,4 +1,7 @@
-Modified Game Mechanics
+<details>
+<summary>Modified Game Mechanics</summary>
+</details>
+
 
 New Game Mechanics
 
