@@ -336,7 +336,8 @@ They grow below the outer End Islands, when broken they might drop their block i
 
 ![imagen](https://user-images.githubusercontent.com/75187144/214433926-84d33d66-4b31-4749-b396-bad42603b76c.png)
 
-### Lore
+![LORE](https://user-images.githubusercontent.com/75187144/215322667-c9c4afa6-1258-48dd-a23d-50c6c4d2992a.png)
+
 When end medium drips from rooted endstone over the Thorny Roots it may have below, it begins to crystallize them, these roots serve as a support for the emerging endbrite tubes, structures that form over very long periods of time and are shaped like tubes that grow one next to the other, 'older' tubes are longer that 'younger' tubes, since they've been growing ever since they first 'sprouted'. 
 
 This material is of a very durable nature due to its grid-like molecular structure made of even smaller tubes 'glued' together. Due to its majorly hollow composition it is also very lightweight.
@@ -452,6 +453,8 @@ Chorus plants can be planted on them, and, for now, they only generate in them, 
 ![GET IT](https://user-images.githubusercontent.com/75187144/215324083-03ff1e06-fa76-4e2b-82f7-0e84607536c0.png)
 
 Anywhere on the surface of the End Highlands biome (the center of The End's outer Islands).
+
+***
 
 <ins>**Known issues and what to expect in future versions**<ins>
 * A lot of changes are expected for this block in the future.
