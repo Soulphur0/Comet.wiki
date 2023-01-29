@@ -1,7 +1,7 @@
 <details>
   <summary>End medium</summary>
 
-### End medium
+# End medium
 
 ![imagen](https://user-images.githubusercontent.com/75187144/214419371-fe120f96-eb2c-4b7a-bfb3-26b379e0b8d3.png)
 
@@ -25,7 +25,7 @@ It's a polar opposite to its overworld equivalent, WITHOUT recurring to a simple
 
 ***
 
-![imagen](https://user-images.githubusercontent.com/75187144/215321937-5f5b989c-afb7-477c-b760-196722e50427.png)
+![imagen](https://user-images.githubusercontent.com/75187144/215323712-f8a242fd-09c7-401a-b8e5-f4c9f458196b.png)
 
 ![imagen](https://user-images.githubusercontent.com/75187144/214419804-be94bd09-0d75-4882-b523-c8b1599ab5c2.png)
 
@@ -43,16 +43,19 @@ This block also produces particles around it, very rarely, simulating upwards es
 
 Finally, your air meter depletes at the same rate as being underwater when inside this semi-solid, so watch out for that!
 
-![imagen](https://user-images.githubusercontent.com/75187144/215321981-d88c8f32-9140-4c30-aa2e-6b7ae3b5aa9c.png)
+***
+
+![imagen](https://user-images.githubusercontent.com/75187144/215324083-03ff1e06-fa76-4e2b-82f7-0e84607536c0.png)
 
 End medium can be found anywhere across the outer End Islands, forming tall clusters of columns called "Vertical Lakes" or "Vertical Puddles".
 
 It can be gathered with a shovel, it's a bit hard to mine, since it is a viscous material.
 
-### Known issues and what to expect in future versions
-- Right now, vertical lakes use the same generation algorithm as basalt columns from basalt deltas; it will be changed in the future to give them their own unique shape.
+***
 
-- Running while jumping over large surfaces of end medium in survival mode causes jittering player movement since the server will try to reposition them. I am well aware of this problem which appears to have something to do with synchronization. It is minor, but I've been struggling to fix it since I cannot spot the origin of this problem, expect it to be fixed in future versions.
+<ins>**Known issues and what to expect in future versions**<ins>
+* Right now, vertical lakes use the same generation algorithm as basalt columns from basalt deltas; it will be changed in the future to give them their own unique shape.
+* Running while jumping over large surfaces of end medium in survival mode causes jittering player movement since the server will try to reposition them. I am well aware of this problem which appears to have something to do with synchronization. It is minor, but I've been struggling to fix it since I cannot spot the origin of this problem, expect it to be fixed in future versions.
 
 </details>
 
