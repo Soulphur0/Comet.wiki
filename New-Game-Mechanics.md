@@ -96,7 +96,7 @@ The Ender Dragon and Wither bosses are immune to all status effects by default, 
 
 Finally, for anti-exploit purposes, if a player is surrounded by lava or buried in blocks while it was crystallized, it will teleport to safety the moment it touches the lava (they still catch on fire), or the moment they begin to suffocate; it is not guaranteed if there is not enough room to find a teleport location though.
 
-#### Known issues and what to expect in future versions
+<ins>**Known issues and what to expect in future versions**</ins>
 
 - Effect duration for potions can be tweaked in the future if it seems too long.
 - Crystallized Allays won't appear as crystallized because they are rendered in a different way, expect this to be fixed in future versions.
