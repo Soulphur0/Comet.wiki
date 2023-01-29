@@ -5,21 +5,27 @@
 
 ![imagen](https://user-images.githubusercontent.com/75187144/214419371-fe120f96-eb2c-4b7a-bfb3-26b379e0b8d3.png)
 
-### Lore
+![imagen](https://user-images.githubusercontent.com/75187144/215322667-c9c4afa6-1258-48dd-a23d-50c6c4d2992a.png)
+
 This substance is an extremely dense liquid that forms crystals when it gets in contact with air, growing upwards and giving shape to large vertical crystal columns that take millions of years to form.
 
 This substance is the base of life in The End, and just like end stone is the anti-cobblestone, end medium is the anti-water of this twisted and inverted, alien dimension.
 
 The sides of this block are composed of dried out medium that has formed sharp vertical crystals while the top of the block remains partially exposed, pushing fresh medium to its surface from its insides.
 
-### Design choices
+***
+
+![imagen](https://user-images.githubusercontent.com/75187144/215323171-ca1ab6fd-67c1-48ba-883f-ece49edc47a7.png)
+
 Along with crystallization, End Medium is the main protagonist of this first release of Comet.
 
 This block was designed with the idea in mind that it should be the equivalent to water in The End, like some sort of anti-water, much like end stone is anti-cobblestone; giving origin to all the shared properties that the living creatures of The End present though its own properties.
 
 It's a polar opposite to its overworld equivalent, WITHOUT recurring to a simple 1:1 design by simply being "purple water" or "purple water that flows upwards", much like Striders were added accounting for the properties of unburnable boats, without recurring to repetitive, lazy or oversimplified design, that some mods added in the past through obsidian/iron and alike boats, in order to supply the need for a lava-based transport method.
 
-### Mechanics
+***
+
+![imagen](https://user-images.githubusercontent.com/75187144/215321937-5f5b989c-afb7-477c-b760-196722e50427.png)
 
 ![imagen](https://user-images.githubusercontent.com/75187144/214419804-be94bd09-0d75-4882-b523-c8b1599ab5c2.png)
 
@@ -37,7 +43,8 @@ This block also produces particles around it, very rarely, simulating upwards es
 
 Finally, your air meter depletes at the same rate as being underwater when inside this semi-solid, so watch out for that!
 
-### Where to find it and how to gather it
+![imagen](https://user-images.githubusercontent.com/75187144/215321981-d88c8f32-9140-4c30-aa2e-6b7ae3b5aa9c.png)
+
 End medium can be found anywhere across the outer End Islands, forming tall clusters of columns called "Vertical Lakes" or "Vertical Puddles".
 
 It can be gathered with a shovel, it's a bit hard to mine, since it is a viscous material.
