@@ -51,6 +51,8 @@ If the player moves, tries to use an item, or tries to attack they will break ou
 
 Bear in mind that crystallization is not instant and won't begin on an entity that has recently received damage, so it can't be used to cheat death, at least not with this method…
 
+***
+
 ### Crystallization by status effect.
 
 ![imagen](https://user-images.githubusercontent.com/75187144/214418471-39f8951c-9d52-4fe9-8a4d-4ad0801bcab4.png)
