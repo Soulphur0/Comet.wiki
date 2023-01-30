@@ -1,3 +1,8 @@
 # Welcome to the Comet wiki!
-The wiki is WIP, you can see what the mod adds for now in [this document.](https://github.com/Soulphur0/Comet/blob/main/PATCH_NOTES.md)
+You can find in its sidebar all the content that Comet has to this day. The most recently added content might not be included yet, for that, you can see what was added in the latest version in the dropdown below.
+
+<details>
+<summary>Content by versions</summary>
+![V1.1.0]()
+</details>
 
